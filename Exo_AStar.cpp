@@ -160,7 +160,7 @@ void AStar(std::vector<Node>& graph, int sizeX, int sizeY, Node start, Node end)
                     {
                         Node* neighbourNode = &graph[neighbourIndex];
 
-                        if (std::find(closedList.begin(), closedList.end(), neighbourNode) == closedList.end()) continue; // not in the closed list, ignore
+                        if (std::find(closedList.begin(), closedList.end(), neighbourNode) == closedList.end()) continue; // Ignorer si neighbour n'est pas dans la closedList
 
                         if (neighbourNode->State == NodeState::Wall || std::find(path.begin(), path.end(), neighbourNode) != path.end())
                         {
